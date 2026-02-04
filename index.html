@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You are special!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1 -->
+<div class="screen active" id="screen-1">
+  <div class="glow-circle">
+    <img src="bear.gif" class="character">
+  </div>
+  <h1 class="title">Hey Beautiful</h1>
+  <p class="subtitle">Do you even know how cute you are?</p>
+  <p class="hint">Tap anywhere 💗</p>
+</div>
+
+<!-- SCREEN 2 -->
+<div class="screen" id="screen-2">
+  <h2 class="title">Open My Heart</h2>
+
+  <button id="openHeartBtn" class="heart-btn">
+    💗 Slowlyyyy
+  </button>
+
+  <div class="loader hidden">
+    <p>Measuring cuteness...</p>
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+    <p id="percent">0%</p>
+  </div>
+
+  <div class="warning hidden" id="warning">
+    ⚠️ Cuteness overload! <br>
+    You are too cute 💕
+  </div>
+</div>
+
+<!-- LIGHTNING FLASH -->
+<div class="flash" id="flash"></div>
+
+
+
+
+<!-- SCREEN 3 -->
+<div class="screen" id="screen-3">
+  
+    <img src="3.gif" class="circle-gif">
+  
+
+  <h2 class="title">Just for you</h2>
+  <p class="subtitle">Tap each one to reveal</p>
+
+  <div class="cards">
+    <div class="card" data-text="You look adorable in the most effortless way.">🤍</div>
+    <div class="card" data-text="You have the sweetest vibe — it feels calm around you.">🤍</div>
+    <div class="card" data-text="Your smile doesn’t try to impress, and that’s why it does.">🤍</div>
+    <div class="card" data-text="There’s something comforting about you.">🤍</div>
+  </div>
+
+  <button id="seeMoreBtn" class="heart-btn hidden">
+    See more →
+  </button>
+</div>
+
+
+
+
+
+<!-- SCREEN 4 -->
+<div class="screen" id="screen-4">
+
+  <h2 class="title">Can we come a little closer....?
+It’s a little secret</h2>
+
+  <div class="bears">
+    <img src="bear-left.gif" class="bear left" id="bearLeft">
+    <img src="bear-right.gif" class="bear right" id="bearRight">
+  </div>
+
+  <p class="hint">Tap anywhere 💗</p>
+
+
+</div>
+
+
+
+
+
+<!-- SCREEN 5 -->
+<div class="screen" id="screen-5">
+
+  <!-- Falling hearts -->
+  <div class="hearts"></div>
+
+  <div class="note note-center">
+    <p>
+      I don’t know when it happened,<br>
+      but somewhere between small moments<br>
+      and quiet thoughts,<br>
+      you started to matter to me.
+      <br><br>
+      This isn’t pressure.<br>
+      It’s just honesty.
+      <br><br>
+      You are special to me 💗
+    </p>
+
+    <button class="heart-btn" id="noteNextBtn">
+      Continue →
+    </button>
+  </div>
+
+</div>
+
+
+
+
+
+
+
+<!-- SCREEN 6 -->
+<div class="screen" id="screen-6">
+
+  <h2 class="title">Will you be my lifeline?</h2>
+  <p class="subtitle">Not to complete me — just to walk beside me 💗</p>
+
+  <div class="choice-buttons">
+    <button class="yes-btn" id="yesBtn">Yes 💕</button>
+    <button class="no-btn" id="noBtn">No 🙈</button>
+  </div>
+
+</div>
+
+
+
+<!-- SCREEN 7 -->
+<div class="screen" id="screen-7">
+
+  <h2 class="title">My Promise</h2>
+
+  <div class="promise">
+    <p>🤍 I will always take care of you</p>
+    <p>🤍 I will never ignore you</p>
+    <p>🤍 I will always respect you</p>
+    <p>🤍 I will always be with you</p>
+  </div>
+  <br>
+    <p class="tap-hint">Tap anywhere 💗</p>
+
+</div>
+
+
+
+<!-- SCREEN 8 : HAPPY ENDING -->
+<div class="screen" id="screen-8">
+
+  
+    <img src="bear.gif" class="final-bear left">
+  
+
+  <h2 class="title">You really made my day 💗</h2>
+  <p class="subtitle"><h2>-</h2></p>
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
